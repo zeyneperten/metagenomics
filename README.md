@@ -39,4 +39,4 @@ Laske C, Müller S, Preische O, et al. Signature of Alzheimer's Disease in Intes
 
 ---
 
-**Author:** [Your Name]
+**Author:** [Zeynep Erten]
